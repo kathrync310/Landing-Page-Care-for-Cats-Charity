@@ -257,6 +257,10 @@ section > h2 {
   gap: 28px;
 }
 
+.how .grid3 {
+  grid-auto-rows: 1fr;
+}
+
 .card {
   padding: 14px 14px 28px;
   border-radius: var(--radius);
@@ -910,5 +914,4 @@ footer .logo {
     width: 100%;
     padding: 18px;
   }
-}
 
