@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Community Events | Care for Cats</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Fustat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page community-page">
+        <div class="community-heading">
+            <a href="index.html">
+                <img class="logo" src="images/logo.svg" alt="Care for Cats logo">
+            </a>
+            <h1>Be The <span>First</span> To Hear About Our Community Events</h1>
+        </div>
+        <p class="lead">
+            Stay connected to receive emails about our upcoming events.<br>
+            We give back to our community through...
+        </p>
+
+        <ul class="events-list">
+            <li>Giveaways</li>
+            <li>Free Goodies</li>
+            <li>Bake Sales</li>
+            <li>Cat Themed Nights</li>
+            <li class="more">And More...</li>
+        </ul>
+
+        <form
+            class="js-signup pill-form wide" data-source="Community events page" data-redirect="thank-you.html" novalidate>
+            <label class="sr" for="e3">Email address</label>
+            <input
+                id="e3" type="email" name="email" placeholder="Enter your Email Address">
+            <button class="btn btn-sm">Submit <span aria-hidden="true">&#10140;</span></button>
+        </form>
+
+        <p class="msg" role="status"></p>
+        <p class="signup-note">Receive emails about all things Care for Cats</p>
+        <small class="signup-note">Unsubscribe anytime</small>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
